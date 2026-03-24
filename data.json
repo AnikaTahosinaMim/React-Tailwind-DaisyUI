@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price": 500,
+    "popular" : true,
+    "duration": "Monthly",
+    "features": [
+      "Access to gym equipment",
+      "Locker facility",
+      "1 personal training session",
+      "Cardio section access"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "price": 1000,
+    "duration": "Monthly",
+    "features": [
+      "All Basic features",
+      "5 personal training sessions",
+      "Diet chart guidance",
+      "Free WiFi",
+      "Group classes (Yoga, Zumba)"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "price": 2000,
+    "duration": "Monthly",
+    "features": [
+      "All Standard features",
+      "Unlimited personal training",
+      "Dedicated trainer",
+      "Sauna & Steam access",
+      "Supplement guidance"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Pro Annual Plan",
+    "price": 20000,
+    "duration": "Yearly",
+    "features": [
+      "All Premium features",
+      "Priority support",
+      "Free gym merchandise",
+      "Access to VIP lounge"
+    ]
+  }
+]
