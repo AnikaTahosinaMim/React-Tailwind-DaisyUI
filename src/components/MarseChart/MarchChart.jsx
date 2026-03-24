@@ -19,10 +19,11 @@ const MarchChart = ({ marcePromised }) => {
   console.log(marceApi);
   return (
     <div>
-      <BarChart height={500} width={500} data={marceChart}>
+      <BarChart height={500} width={800} data={marceChart}>
         <XAxis dataKey={"name"}></XAxis>
         <YAxis></YAxis>
         <Bar dataKey={"math"} fill="red"></Bar>
+        <Bar dataKey={"chemistry"} fill="green"></Bar>
       </BarChart>
     </div>
   );
